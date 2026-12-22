@@ -1,0 +1,424 @@
+```
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Vibhu Agarwal — SDE III / Senior Engineer with 12+ years of experience across JPMorganChase, PayPal, Citi, UBS and Amdocs. Java, Spring Boot, Kafka, Microservices, Distributed Systems, Cloud and Backend Engineering. Immediate Joiner.">
+<meta name="author" content="Vibhu Agarwal">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Vibhu Agarwal | SDE III · Senior Engineer">
+<meta property="og:description" content="12+ years building scalable, secure and high-performance software systems across global technology and enterprise environments. Immediate Joiner.">
+<title>Vibhu Agarwal | SDE III · Senior Engineer</title>
+
+<style>
+:root{
+ --bg:#f6f8fb;--surface:#fff;--soft:#f8fafc;--ink:#101828;--text:#344054;
+ --muted:#667085;--line:#e4e7ec;--blue:#175cd3;--blue2:#1849a9;
+ --green:#067647;--greenbg:#ecfdf3;--navy:#101828;
+ --shadow:0 10px 30px rgba(16,24,40,.055);--radius:16px
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased}
+a{text-decoration:none;color:inherit}
+.container{width:min(1140px,calc(100% - 48px));margin:auto}
+nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{height:64px;display:flex;align-items:center;justify-content:space-between}
+.brand{font-size:19px;font-weight:950;letter-spacing:-.05em}.brand span{color:var(--blue)}
+.navlinks{display:flex;gap:20px;align-items:center;color:var(--muted);font-size:12px;font-weight:800}
+.navlinks a:hover{color:var(--blue)}.navlinks .cta{background:var(--navy);color:#fff;padding:8px 12px;border-radius:8px}
+
+.hero{background:#fff;border-bottom:1px solid var(--line)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.25fr) 360px;gap:58px;align-items:center;padding:72px 0 64px}
+.badge,.availability{display:inline-flex;align-items:center;gap:8px;border:1px solid #abefc6;background:var(--greenbg);color:var(--green);padding:6px 10px;border-radius:999px;font-size:11px;font-weight:900}
+.live{width:7px;height:7px;border-radius:50%;background:#12b76a}
+h1{font-size:clamp(48px,7vw,78px);line-height:.95;letter-spacing:-.075em;margin:18px 0 12px}
+.headline{font-size:clamp(21px,3vw,29px);font-weight:900;line-height:1.18;letter-spacing:-.04em}
+.hero-text{max-width:800px;color:var(--muted);font-size:16px;margin:18px 0 0}.hero-text strong{color:var(--text)}
+.actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:25px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:10px 14px;border:1px solid #d0d5dd;border-radius:8px;background:#fff;font-size:12px;font-weight:900}
+.btn:hover{box-shadow:0 5px 15px rgba(16,24,40,.07);transform:translateY(-1px)}
+.btn-blue{background:var(--blue);border-color:var(--blue);color:#fff}.btn-primary{background:var(--navy);border-color:var(--navy);color:#fff}
+
+.hero-panel{background:var(--soft);border:1px solid var(--line);border-radius:18px;padding:24px}
+.hero-profile{display:flex;align-items:center;gap:15px;padding-bottom:19px;margin-bottom:18px;border-bottom:1px solid var(--line)}
+.profile-photo{width:72px;height:72px;border-radius:50%;object-fit:cover;object-position:center 16%;background:#eef2f7;border:4px solid #fff;box-shadow:0 0 0 1px #dbe5ff,0 7px 18px rgba(16,24,40,.12)}
+.profile-name{font-size:14px;font-weight:950;margin:0}.profile-role{font-size:11px;color:var(--muted);margin-top:2px}
+.panel-label{font-size:10px;font-weight:950;letter-spacing:.13em;color:var(--muted)}.years{font-size:50px;line-height:1;font-weight:950;color:var(--blue);letter-spacing:-.06em;margin-top:7px}.panel-sub{font-size:12px;color:var(--muted)}
+.facts{display:grid;gap:8px;margin-top:17px}.fact{display:flex;justify-content:space-between;gap:15px;font-size:11px}.fact span{color:var(--muted);text-align:right}
+.profiles{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:17px}.profile-link{display:flex;align-items:center;justify-content:center;gap:7px;padding:9px;border:1px solid var(--line);background:#fff;border-radius:8px;text-align:center;font-size:11px;font-weight:900}.profile-link svg{width:15px;height:15px;display:block}.profile-link:hover{border-color:#98b4ef;color:var(--blue)}
+
+section{padding:64px 0}.eyebrow{font-size:10px;font-weight:950;letter-spacing:.15em;text-transform:uppercase;color:var(--blue)}
+.title{font-size:32px;line-height:1.08;letter-spacing:-.055em;margin:6px 0 8px}.copy{max-width:820px;color:var(--muted);font-size:14px;margin:0 0 26px}
+
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.metric{background:#fff;border:1px solid var(--line);border-radius:13px;padding:18px}.metric b{display:block;font-size:27px;letter-spacing:-.05em}.metric span{font-size:11px;color:var(--muted)}
+
+.employers{margin-top:35px;padding-top:25px;border-top:1px solid var(--line)}
+.employer-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:13px}
+.employer{min-height:102px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;background:#fff;border:1px solid var(--line);border-radius:13px}.employer img{width:105px;height:34px;object-fit:contain}.employer small{font-size:10px;color:var(--muted);font-weight:800}
+
+.timeline{border-left:2px solid #d9dee8;margin-left:8px;padding-left:29px}.job{position:relative;margin-bottom:45px}.job:last-child{margin-bottom:0}
+.job:before{content:"";position:absolute;left:-37px;top:8px;width:10px;height:10px;border-radius:50%;background:var(--blue);box-shadow:0 0 0 5px #eff4ff}
+.job-header{display:flex;justify-content:space-between;gap:20px}.job h3{margin:0;font-size:19px;line-height:1.25;letter-spacing:-.025em}.job-date{white-space:nowrap;color:#98a2b3;font-size:11px}
+.job-role{margin:4px 0 9px;color:var(--blue);font-size:11px;font-weight:900}.job-intro{margin:0;color:var(--muted);font-size:13px}
+.project-label{display:inline-block;margin-top:15px;padding:4px 8px;border-radius:6px;background:#eff4ff;color:var(--blue2);font-size:9px;font-weight:950;letter-spacing:.08em;text-transform:uppercase}
+.project-name{margin:7px 0 5px;font-size:15px;font-weight:950;letter-spacing:-.015em}.job ul{margin:5px 0 0;padding-left:18px}.job li{margin:5px 0;color:var(--muted);font-size:13px}
+.impact-line{margin-top:13px;padding:9px 11px;border-left:3px solid #175cd3;background:#f8faff;color:#475467;font-size:11px;border-radius:0 7px 7px 0}
+.impact-line strong{color:#101828}
+
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}.tag{padding:4px 8px;border:1px solid #eaecf0;border-radius:999px;background:#f8f9fb;color:#344054;font-size:10px;font-weight:800}
+
+.stack-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.stack-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px}.stack-card h3{margin:0 0 7px;font-size:16px}.stack-card p{margin:0;color:var(--muted);font-size:12px}
+
+.project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.project{background:#fff;border:1px solid var(--line);border-radius:16px;padding:23px}.project:hover{box-shadow:var(--shadow);transform:translateY(-2px)}
+.project-company{font-size:9px;font-weight:950;letter-spacing:.14em;color:var(--blue)}.project h3{font-size:18px;margin:5px 0 7px;letter-spacing:-.025em}.project p{font-size:12px;color:var(--muted);margin:0}
+
+.architecture{background:#fff;border:1px solid var(--line);border-radius:17px;padding:26px}.architecture h3{font-size:22px;letter-spacing:-.03em;margin:5px 0 7px}.architecture p{font-size:13px;color:var(--muted);max-width:850px;margin:0}
+.flow{display:flex;align-items:center;flex-wrap:wrap;gap:7px;margin-top:20px}.flow-box{padding:8px 10px;border:1px solid #dbe5ff;background:#eff4ff;color:var(--blue2);border-radius:7px;font-size:10px;font-weight:900}.flow-arrow{color:var(--blue);font-weight:950}
+
+.impact-grid{display:grid;grid-template-columns:1fr 1fr;gap:13px}.impact-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:21px}.impact-card h3{margin:0 0 6px;font-size:16px}.impact-card p{margin:0;color:var(--muted);font-size:12px}
+.ai{background:linear-gradient(135deg,#f8faff,#fff);border:1px solid #dbe5ff;border-radius:17px;padding:27px}.ai h3{font-size:24px;margin:5px 0 8px;letter-spacing:-.035em}.ai p{color:var(--muted);max-width:850px}.ai-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:20px}.ai-item{background:#fff;border:1px solid #e1e8f7;border-radius:12px;padding:16px}.ai-item strong{font-size:12px}.ai-item span{display:block;color:var(--muted);font-size:11px;margin-top:4px}
+
+.contact-card{background:var(--navy);color:#fff;border-radius:18px;padding:34px}.contact-card .eyebrow{color:#98b4ef}.contact-card h2{font-size:36px;letter-spacing:-.055em;margin:7px 0}.contact-card p{color:#d0d5dd;max-width:780px;font-size:13px}.contact-actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:20px}.contact-actions a{padding:9px 12px;border:1px solid #475467;border-radius:8px;font-size:11px;font-weight:900;color:#fff}.contact-actions .primary{background:#fff;color:var(--navy);border-color:#fff}
+
+footer{background:#fff;border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:11px}.footer{display:flex;justify-content:space-between;gap:15px}
+
+
+
+.target-roles-compact{padding:20px 0;background:#f8fafc;border-bottom:1px solid var(--line)}
+.target-bar{display:flex;align-items:center;flex-wrap:wrap;gap:7px}
+.target-label{font-size:9px;font-weight:950;letter-spacing:.14em;color:var(--muted);margin-right:4px}
+.target-role{padding:6px 10px;border:1px solid var(--line);border-radius:999px;background:#fff;color:#475467;font-size:10px;font-weight:800}
+.target-role strong{color:var(--ink)}
+.target-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:11px}
+.target-card{background:#fff;border:1px solid var(--line);border-radius:13px;padding:18px;box-shadow:0 4px 16px rgba(16,24,40,.035)}
+.target-card strong{display:block;font-size:13px}
+.target-card span{display:block;margin-top:4px;color:var(--muted);font-size:11px}
+@media(max-width:950px){
+ .hero-grid{grid-template-columns:1fr;gap:30px}.hero-panel{max-width:520px}
+ .metrics{grid-template-columns:1fr 1fr}.employer-grid{grid-template-columns:repeat(3,1fr)}
+ .stack-grid{grid-template-columns:1fr 1fr}.ai-grid{grid-template-columns:1fr 1fr}.target-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:700px){
+ .container{width:min(100% - 28px,1140px)}.navlinks{display:none}section{padding:50px 0}
+ .project-grid,.stack-grid,.impact-grid,.target-grid{grid-template-columns:1fr}.employer-grid{grid-template-columns:1fr 1fr}
+ .job-header{display:block}.job-date{display:block;margin-top:4px}.flow{display:grid;grid-template-columns:1fr}.flow-arrow{text-align:center;transform:rotate(90deg)}
+ .title{font-size:29px}.ai-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:480px){
+ h1{font-size:52px}.metrics,.employer-grid,.ai-grid{grid-template-columns:1fr}.actions .btn{width:100%}.footer{flex-direction:column}
+}
+@media print{
+ nav,.actions,.contact-actions{display:none!important}body{background:#fff}.hero{border:0}section{padding:28px 0}.hero-grid{padding:35px 0}
+}
+</style>
+</head>
+
+<body>
+<nav>
+ <div class="container nav">
+  <a class="brand" href="#">Vibhu<span>.</span></a>
+  <div class="navlinks">
+   <a href="#target-roles">Target Roles</a><a href="#profile">Profile</a><a href="#experience">Experience</a><a href="#technology">Technology</a><a href="#projects">Projects</a><a class="cta" href="#contact">Contact</a>
+  </div>
+ </div>
+</nav>
+
+<header class="hero">
+ <div class="container hero-grid">
+  <div>
+   <div class="availability"><span class="live"></span> Immediate Joiner</div>
+   <h1>Vibhu Agarwal</h1>
+   <div class="headline">SDE III | Staff Software Engineer</div>
+   <p class="hero-text"><strong>12+ years</strong> building scalable, secure and high-performance software systems across <strong>JPMorganChase, PayPal, Citi, UBS and Amdocs</strong>. Specialized in <strong>Java, Spring Boot, Apache Kafka, Microservices, Distributed Systems, Cloud and modern backend engineering</strong>.</p>
+   <div class="tags">
+    <span class="tag">Distributed Systems</span><span class="tag">Microservices</span><span class="tag">Kafka</span><span class="tag">Backend Engineering</span><span class="tag">Cloud</span><span class="tag">System Design</span>
+   </div>
+   <div class="actions">
+    <a class="btn btn-blue" href="#contact">Recruiter Contact →</a>
+    <a class="btn btn-primary" href="Vibhu_12+YOE_JPMorgan_PayPal_Resume.pdf">Download Resume ↓</a>
+    <a class="btn" href="https://www.linkedin.com/in/vibhuagwl/" target="_blank" rel="noopener">LinkedIn ↗</a>
+   </div>
+  </div>
+
+  <aside class="hero-panel">
+   <div class="hero-profile">
+    <img class="profile-photo" src="assets/profile.png" alt="Vibhu Agarwal">
+    <div><p class="profile-name">Vibhu Agarwal</p><div class="profile-role">SDE III · Senior Engineer</div></div>
+   </div>
+   <div class="panel-label">CAREER SNAPSHOT</div>
+   <div class="years">12+</div>
+   <div class="panel-sub">years of software engineering</div>
+   <div class="facts">
+    <div class="fact"><b>Domain</b><span>Enterprise Technology · Software</span></div>
+    <div class="fact"><b>Focus</b><span>Backend · Distributed Systems</span></div>
+    <div class="fact"><b>Core</b><span>Java · Spring Boot · Kafka</span></div>
+    <div class="fact"><b>Cloud</b><span>AWS · GCP</span></div>
+   </div>
+   <div class="profiles">
+    <a class="profile-link" href="https://github.com/vibhuagwl" target="_blank" rel="noopener">GitHub ↗</a>
+    <a class="profile-link" href="https://leetcode.com/vibhuagwl/" target="_blank" rel="noopener">LeetCode ↗</a>
+   </div>
+  </aside>
+ </div>
+</header><section id="target-roles" class="target-roles-compact">
+ <div class="container">
+  <div class="target-bar">
+   <span class="target-label">TARGET ROLES</span>
+   <span class="target-role"><strong>SDE III</strong></span>
+   <span class="target-role"><strong>Staff Software Engineer</strong></span>
+   <span class="target-role">Senior Backend Engineer</span>
+   <span class="target-role">Software Architect</span>
+   <span class="target-role">Technical Lead</span>
+  </div>
+ </div>
+</section>
+
+
+
+<main>
+
+<section id="profile">
+ <div class="container">
+  <div class="eyebrow">03 · Engineering Profile</div>
+  <h2 class="title">Senior engineering for scalable systems at scale.</h2>
+  <p class="copy">A recruiter-focused profile combining 12+ years of software engineering, distributed-system design, cloud technologies and measurable engineering impact.</p>
+
+  <div class="metrics">
+   <div class="metric"><b>50M+</b><span>Monthly transaction scale in selected high-volume workloads</span></div>
+   <div class="metric"><b>90%</b><span>Faster report generation through automation</span></div>
+   <div class="metric"><b>$1M+</b><span>Annual savings from selected optimization work</span></div>
+   <div class="metric"><b>99.9%</b><span>Availability target in high-volume systems</span></div>
+  </div>
+
+  <div class="employers">
+   <div class="eyebrow" style="text-align:center;color:#667085">Career across global technology & enterprise organizations</div>
+   <div class="employer-grid">
+    <a class="employer" href="https://www.jpmorganchase.com/" target="_blank" rel="noopener"><img src="assets/companies/jpmc.svg" alt="JPMorganChase"><small>JPMorganChase</small></a>
+    <a class="employer" href="https://www.paypal.com/" target="_blank" rel="noopener"><img src="assets/companies/paypal.svg" alt="PayPal"><small>PayPal</small></a>
+    <a class="employer" href="https://www.citigroup.com/" target="_blank" rel="noopener"><img src="assets/companies/citi.svg" alt="Citi"><small>Citi</small></a>
+    <a class="employer" href="https://www.ubs.com/" target="_blank" rel="noopener"><img src="assets/companies/ubs.svg" alt="UBS"><small>UBS</small></a>
+    <a class="employer" href="https://www.amdocs.com/" target="_blank" rel="noopener"><img src="assets/companies/amdocs.svg" alt="Amdocs"><small>Amdocs</small></a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="experience">
+ <div class="container">
+  <div class="eyebrow">02 · Professional Experience</div>
+  <h2 class="title">Career progression across global technology organizations</h2>
+  <p class="copy">A concise view of senior engineering ownership, technical depth and measurable platform impact.</p>
+
+  <div class="timeline">
+
+   <article class="job">
+    <div class="job-header">
+     <h3>Software Development Engineer (SDE III) | Senior Software Engineer — JPMorganChase</h3>
+     <span class="job-date">Current · FinTech / Banking</span>
+    </div>
+    <div class="job-role">Financial Transactions · Cash Management · Java · Spring Boot · Kafka</div>
+    <p class="job-intro">Designed and delivered backend capabilities for a high-volume financial transaction and cash-management platform spanning payment processing, participant onboarding, batching, reconciliation and banking integrations.</p>
+
+    <div class="project-label">Flagship Platform</div>
+    <div class="project-name">Financial Transaction & Cash Management Platform</div>
+    <ul>
+     <li>Engineered Spring Boot microservices and Kafka-based workflows supporting <strong>50M+ monthly transactions</strong> in selected financial-processing capabilities.</li>
+     <li>Delivered payment, cash-processing, batching, participant-onboarding and reconciliation workflows with strong consistency and failure handling.</li>
+     <li>Integrated HSBC payment-status and validation services aligned with <strong>PAIN standards</strong>; implemented secure banking integrations.</li>
+     <li>Strengthened transaction reliability through <strong>idempotency, distributed locking, concurrency controls, retry and recovery patterns</strong>.</li>
+     <li>Improved performance and operational efficiency through database optimization, caching, asynchronous processing and Kafka DLQ replay capabilities.</li>
+    </ul>
+
+    <div class="impact-line"><strong>Impact:</strong> High-scale transaction processing, improved production resilience and reduced manual recovery effort.</div>
+    <div class="tags"><span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">Apache Kafka</span><span class="tag">Microservices</span><span class="tag">PostgreSQL</span><span class="tag">MongoDB</span><span class="tag">OAuth2</span><span class="tag">JWT</span></div>
+   </article>
+
+   <article class="job">
+    <div class="job-header">
+     <h3>Software Engineer III (SDE III) — PayPal</h3>
+     <span class="job-date">Payments · FinTech</span>
+    </div>
+    <div class="job-role">Payment Processing · Java · Spring · Backend Integrations</div>
+    <p class="job-intro">Developed backend services and integrations supporting payment and transaction-processing workflows in a global payments environment.</p>
+    <ul>
+     <li>Built Java/Spring services and REST APIs supporting payment-processing and transaction-management workflows.</li>
+     <li>Developed downstream integrations across payment lifecycle and financial-processing workflows.</li>
+     <li>Implemented reliable transaction handling, secure integrations and production failure-management patterns.</li>
+     <li>Optimized backend services for scalability, performance and operational reliability.</li>
+    </ul>
+    <div class="impact-line"><strong>Impact:</strong> Contributed to reliable, scalable payment-processing capabilities in a global FinTech environment.</div>
+    <div class="tags"><span class="tag">Java</span><span class="tag">Spring</span><span class="tag">REST APIs</span><span class="tag">Microservices</span><span class="tag">Payments</span></div>
+   </article>
+
+   <article class="job">
+    <div class="job-header">
+     <h3>Senior Software Engineer (Officer) — Citi</h3>
+     <span class="job-date">Investment Banking · Financial Risk</span>
+    </div>
+    <div class="job-role">FRTB · Risk Processing · Java · Spring Boot · Kafka · Concurrency</div>
+    <p class="job-intro">Built and optimized high-performance backend services for investment-banking and financial risk-processing workloads, improving processing efficiency, API throughput and production reliability.</p>
+
+    <div class="project-name">Investment Banking Risk & Regulatory Processing Platform</div>
+    <ul>
+     <li>Developed Spring Boot services for large-scale financial risk-processing workflows.</li>
+     <li>Improved processing throughput using <strong>parallelism, CompletableFuture, Executor Framework and ForkJoinPool</strong>.</li>
+     <li>Implemented thread-safe processing and concurrency controls using <strong>ReentrantLock</strong>.</li>
+     <li>Built Kafka-based asynchronous workflows and optimized MongoDB access through caching and database tuning.</li>
+    </ul>
+    <div class="impact-line"><strong>Impact:</strong> Improved job execution speed by up to <strong>80%</strong> and API throughput by up to <strong>70%</strong> through parallel processing, concurrency optimization, caching and database tuning.</div>
+    <div class="impact-line"><strong>Engineering Impact:</strong> Strengthened scalability and production reliability through asynchronous processing, thread-safe concurrency, retry patterns and performance optimization.</div>
+   </article>
+
+   <article class="job">
+    <div class="job-header">
+     <h3>Senior Software Engineer (Authorized Officer) — UBS</h3>
+     <span class="job-date">Financial Services · Investment Banking</span>
+    </div>
+    <div class="job-role">Java · Enterprise Backend · Financial Data Processing</div>
+    <p class="job-intro">Developed enterprise backend services supporting investment-banking and financial-data processing workflows.</p>
+    <ul>
+     <li>Developed Java backend services and REST APIs for financial workflows and enterprise integrations.</li>
+     <li>Supported scalable processing, production reliability, technical design and release delivery.</li>
+     <li>Participated in code reviews, troubleshooting and cross-functional delivery of financial technology solutions.</li>
+    </ul>
+    <div class="impact-line"><strong>Impact:</strong> Delivered maintainable backend capabilities for enterprise investment-banking workflows.</div>
+    <div class="tags"><span class="tag">Java</span><span class="tag">Spring</span><span class="tag">REST APIs</span><span class="tag">Investment Banking</span></div>
+   </article>
+
+   <article class="job">
+    <div class="job-header">
+     <h3>Senior Software Engineer — Amdocs</h3>
+     <span class="job-date">Enterprise Software · Billing / Payments</span>
+    </div>
+    <div class="job-role">Java · Billing · Payments · Enterprise Applications</div>
+    <p class="job-intro">Developed enterprise Java applications supporting billing, invoicing, collections, payment processing and cash-application workflows.</p>
+    <ul>
+     <li>Developed billing and payment workflows and integrated payment gateways including <strong>First Data and PayPal</strong>.</li>
+     <li>Built backend components supporting financial calculations, recurring billing, charges, adjustments, taxes and collections.</li>
+     <li>Supported production issues and collaborated across engineering, testing and business teams.</li>
+    </ul>
+    <div class="impact-line"><strong>Impact:</strong> Built foundational enterprise experience across billing, payments and financial transaction workflows.</div>
+    <div class="tags"><span class="tag">Java</span><span class="tag">Spring</span><span class="tag">REST APIs</span><span class="tag">Payment Gateways</span><span class="tag">Billing</span></div>
+   </article>
+
+  </div>
+ </div>
+</section>
+
+<section id="technology">
+ <div class="container">
+  <div class="eyebrow">04 · Technology</div>
+  <h2 class="title">Core Technology & Engineering Capabilities</h2>
+  <p class="copy">Organized for fast recruiter and engineering-manager scanning, with emphasis on technologies directly relevant to senior backend and distributed-systems roles.</p>
+  <div class="stack-grid">
+   <div class="stack-card"><h3>Java & Spring</h3><p>Production backend services, APIs and application architecture.</p><div class="tags"><span class="tag">Java 8–21</span><span class="tag">Spring Boot</span><span class="tag">Spring Framework</span><span class="tag">Spring Kafka</span><span class="tag">WebFlux</span><span class="tag">REST APIs</span></div></div>
+   <div class="stack-card"><h3>Distributed Systems</h3><p>Event-driven architecture, asynchronous processing and failure recovery.</p><div class="tags"><span class="tag">Apache Kafka</span><span class="tag">Debezium CDC</span><span class="tag">Consumer Groups</span><span class="tag">DLQ</span><span class="tag">Replay</span><span class="tag">Saga</span><span class="tag">Circuit Breaker</span></div></div>
+   <div class="stack-card"><h3>Architecture & Performance</h3><p>Scalability, concurrency, consistency and resilient system design.</p><div class="tags"><span class="tag">System Design</span><span class="tag">Concurrency</span><span class="tag">Multithreading</span><span class="tag">Distributed Locking</span><span class="tag">Caching</span><span class="tag">Fault Tolerance</span></div></div>
+   <div class="stack-card"><h3>Cloud & Data</h3><p>Cloud platforms and persistence technologies for enterprise workloads.</p><div class="tags"><span class="tag">AWS</span><span class="tag">GCP</span><span class="tag">PostgreSQL</span><span class="tag">MySQL</span><span class="tag">MongoDB</span><span class="tag">Oracle</span><span class="tag">Cassandra</span><span class="tag">Redis</span></div></div>
+   <div class="stack-card"><h3>Security & Quality</h3><p>Secure service communication, automated testing and engineering quality.</p><div class="tags"><span class="tag">OAuth2</span><span class="tag">JWT</span><span class="tag">SSL/TLS</span><span class="tag">JUnit</span><span class="tag">Mockito</span><span class="tag">SonarQube</span><span class="tag">Black Duck</span><span class="tag">CyberArk</span></div></div>
+   <div class="stack-card"><h3>Cloud Operations & Delivery</h3><p>CI/CD, observability, deployment automation and production engineering.</p><div class="tags"><span class="tag">Jenkins</span><span class="tag">Docker</span><span class="tag">CI/CD</span><span class="tag">Splunk</span><span class="tag">Graylog</span><span class="tag">Monitoring</span><span class="tag">Production Support</span></div></div>
+  </div>
+ </div>
+</section>
+
+<section id="projects">
+ <div class="container">
+  <div class="eyebrow">05 · Selected Engineering Work</div>
+  <h2 class="title">Systems, Platforms & Engineering Impact</h2>
+  <p class="copy">Selected systems that demonstrate distributed-system expertise, scalability, resilience, performance and measurable business impact.</p>
+
+  <div class="project-grid">
+   <article class="project"><div class="project-company">JPMORGANCHASE</div><h3>Enterprise Transaction & Platform Modernization</h3><p>Designed and delivered scalable Spring Boot microservices and Kafka-based workflows supporting high-volume processing, integrations, recovery and modernization. Improved reliability through idempotency, distributed locking, concurrency controls and DLQ replay, while supporting selected workloads at <strong>50M+ monthly transactions</strong>.</p><div class="tags"><span class="tag">50M+ Transactions</span><span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">Kafka</span><span class="tag">Microservices</span><span class="tag">Distributed Systems</span></div></article>
+   <article class="project"><div class="project-company">CITI</div><h3>Investment Banking Risk & Regulatory Processing Platform — FRTB</h3><p>High-performance financial risk-processing services using Java, Spring Boot, Kafka, MongoDB, concurrency and parallel processing.</p><div class="tags"><span class="tag">FRTB</span><span class="tag">Kafka</span><span class="tag">MongoDB</span><span class="tag">Concurrency</span></div></article>
+   <article class="project"><div class="project-company">CITI</div><h3>Investment Banking Batch Processing & Data Platform — Shade</h3><p>Large-scale financial batch-processing workflows with parallel processing, scheduling, retry, failure recovery and production optimization.</p><div class="tags"><span class="tag">Batch</span><span class="tag">Java</span><span class="tag">Concurrency</span><span class="tag">Financial Data</span></div></article>
+   <article class="project"><div class="project-company">PAYPAL</div><h3>Global Payment Processing & Transaction Platform</h3><p>Backend services and integrations supporting payment processing, transaction management, secure services and reliable payment workflows.</p><div class="tags"><span class="tag">Java</span><span class="tag">Spring</span><span class="tag">Payments</span><span class="tag">REST APIs</span></div></article>
+   <article class="project"><div class="project-company">UBS</div><h3>Investment Banking & Financial Data Processing Platform</h3><p>Enterprise backend services supporting investment-banking workflows, financial-data processing, integrations and production reliability.</p><div class="tags"><span class="tag">Java</span><span class="tag">Spring</span><span class="tag">Banking</span><span class="tag">Financial Data</span></div></article>
+   <article class="project"><div class="project-company">AMDOCS</div><h3>Enterprise Billing, Payments & Cash Application Platform</h3><p>Enterprise billing, invoicing, collection, payment processing and cash-application workflows with First Data and PayPal gateway integrations.</p><div class="tags"><span class="tag">Java</span><span class="tag">Billing</span><span class="tag">Payments</span><span class="tag">Payment Gateways</span></div></article>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="container">
+  <div class="eyebrow">06 · Engineering Impact</div>
+  <h2 class="title">Business outcomes behind the engineering.</h2>
+  <p class="copy">The strongest senior-engineering story connects architecture decisions to measurable operational, performance and cost outcomes.</p>
+  <div class="impact-grid">
+   <div class="impact-card"><h3>Scale & Reliability</h3><p>Engineered and supported high-volume financial-processing workflows with selected capabilities operating at <strong>50M+ monthly transactions</strong>.</p></div>
+   <div class="impact-card"><h3>Performance & Automation</h3><p>Delivered automation and parallel-processing improvements that contributed to <strong>90% faster report generation</strong> in selected workloads.</p></div>
+   <div class="impact-card"><h3>Cost Optimization</h3><p>Contributed to platform and analytics optimization initiatives associated with <strong>$1M+ annual savings</strong>.</p></div>
+   <div class="impact-card"><h3>Production Resilience</h3><p>Improved recovery and operational efficiency through Kafka DLQ replay, retry, failure handling, idempotency and distributed-processing controls.</p></div>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="container">
+  <div class="architecture">
+   <div class="eyebrow">07 · Architecture Focus</div>
+   <h3>Designing reliable systems for scale, speed and resilience.</h3>
+   <p>My engineering focus combines strong software-engineering fundamentals with distributed-system design: scalability, concurrency, consistency, asynchronous processing, resilience, observability, performance and secure integrations.</p>
+   <div class="flow">
+    <div class="flow-box">Client / Upstream</div><div class="flow-arrow">→</div>
+    <div class="flow-box">API / REST</div><div class="flow-arrow">→</div>
+    <div class="flow-box">Spring Boot</div><div class="flow-arrow">→</div>
+    <div class="flow-box">Kafka</div><div class="flow-arrow">→</div>
+    <div class="flow-box">Business Processing</div><div class="flow-arrow">→</div>
+    <div class="flow-box">DB / Cache</div><div class="flow-arrow">→</div>
+    <div class="flow-box">Monitoring / Recovery</div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="container">
+  <div class="ai">
+   <div class="eyebrow">08 · AI-Assisted Engineering</div>
+   <h3>AI as an engineering productivity layer.</h3>
+   <p>Applying AI-assisted development thoughtfully across implementation, testing, documentation and optimization while keeping architecture, security, reliability and production decisions engineering-led.</p>
+   <div class="ai-grid">
+    <div class="ai-item"><strong>Code & API Optimization</strong><span>Refactoring, performance analysis and efficient backend design.</span></div>
+    <div class="ai-item"><strong>Testing & Quality</strong><span>Test generation, edge-case analysis and quality improvements.</span></div>
+    <div class="ai-item"><strong>Developer Productivity</strong><span>Documentation, debugging and implementation acceleration.</span></div>
+    <div class="ai-item"><strong>Architecture Exploration</strong><span>Evaluating design alternatives and distributed-system trade-offs.</span></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+
+
+
+<section id="contact">
+ <div class="container">
+  <div class="contact-card">
+   <div class="eyebrow">10 · Recruiter Contact</div>
+   <h2>Available for the next challenge.</h2>
+   <p>I am an <strong>Immediate Joiner</strong> and open to Senior Software Engineer, SDE III, Staff-track and senior backend opportunities involving Java, distributed systems, microservices, Kafka, cloud and enterprise platforms.</p>
+   <div class="contact-actions">
+    <a class="primary" href="mailto:vibhuagwl@gmail.com">Email Vibhu ↗</a>
+    <a href="https://www.linkedin.com/in/vibhuagwl/" target="_blank" rel="noopener">LinkedIn ↗</a>
+    <a href="https://github.com/vibhuagwl" target="_blank" rel="noopener">GitHub ↗</a>
+    <a href="https://leetcode.com/vibhuagwl/" target="_blank" rel="noopener">LeetCode ↗</a>
+    <a href="Vibhu_12+YOE_JPMorgan_PayPal_Resume.pdf">Download Resume ↓</a>
+   </div>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<footer>
+ <div class="container footer">
+  <span>Vibhu Agarwal · SDE III / Senior Java Backend Engineer</span>
+  <span>SDE III · Java · Spring Boot · Kafka · Distributed Systems · Cloud</span>
+ </div>
+</footer>
+</body>
+</html>
+
+```
